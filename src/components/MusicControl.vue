@@ -107,7 +107,7 @@ defineExpose({ play, pause, toggle })
                 opacity="0.55"
             />
             <circle cx="7" cy="18" r="2.4" fill="currentColor" stroke="none" opacity="0.55" />
-        
+            <circle cx="17" cy="16" r="2.4" fill="currentColor" stroke="none" opacity="0.55" />
             </svg>
         </span>
     </button>
