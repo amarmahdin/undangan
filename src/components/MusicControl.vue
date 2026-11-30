@@ -94,6 +94,8 @@ defineExpose({ play, pause, toggle })
             </svg>
             <svg
                 v-else
+                class="h-5 w-5"
+                viewBox="0 0 24 24"
             >
 
             </svg>
