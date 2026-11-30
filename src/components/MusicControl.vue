@@ -75,6 +75,8 @@ defineExpose({ play, pause, toggle })
         :aria-pressed="playing"
         @click="toggle"
     >
+        <span class="relative flex h-5 w-5 items-center justify-center" aria-hidden="true">
 
+        </span>
     </button>
 </template>
