@@ -130,4 +130,8 @@ defineExpose({ play, pause, toggle })
         opacity: 0.88;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    
+}
 </style>
