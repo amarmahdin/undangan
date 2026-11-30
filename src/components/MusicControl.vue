@@ -84,7 +84,9 @@ defineExpose({ play, pause, toggle })
                 stroke="currentColor"
                 stroke-width="1.6"
             >
-
+            <path
+                d="M9 18V6l10-2v12"
+            />
             </svg>
         </span>
     </button>
