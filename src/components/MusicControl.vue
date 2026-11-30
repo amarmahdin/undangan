@@ -92,6 +92,11 @@ defineExpose({ play, pause, toggle })
             <circle cx="7" cy="18" r="2.4" fill="currentColor" stroke="none" />
             <circle cx="17" cy="16" r="2.4" fill="currentColor" stroke="none" />
             </svg>
+            <svg
+                v-else
+            >
+
+            </svg>
         </span>
     </button>
 </template>
