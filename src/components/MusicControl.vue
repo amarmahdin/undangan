@@ -120,10 +120,13 @@ defineExpose({ play, pause, toggle })
 }
 
 @keyframes music-pulse {
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 1;
-  }
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        
+    }
 }
 </style>
