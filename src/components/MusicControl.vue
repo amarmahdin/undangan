@@ -78,6 +78,8 @@ defineExpose({ play, pause, toggle })
         <span class="relative flex h-5 w-5 items-center justify-center" aria-hidden="true">
             <svg
                 v-if="playing"
+                class="music-icon h-5 w-5"
+                viewBox="0 0 24 24"
             >
 
             </svg>
