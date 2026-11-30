@@ -115,5 +115,7 @@ defineExpose({ play, pause, toggle })
 </template>
 
 <style scoped>
-
+.music-icon {
+    
+}
 </style>
