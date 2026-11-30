@@ -123,6 +123,7 @@ defineExpose({ play, pause, toggle })
   0%,
   100% {
     transform: scale(1);
+    opacity: 1;
   }
 }
 </style>
