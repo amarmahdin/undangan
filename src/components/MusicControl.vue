@@ -76,7 +76,11 @@ defineExpose({ play, pause, toggle })
         @click="toggle"
     >
         <span class="relative flex h-5 w-5 items-center justify-center" aria-hidden="true">
+            <svg
+                v-if="playing"
+            >
 
+            </svg>
         </span>
     </button>
 </template>
