@@ -80,6 +80,8 @@ defineExpose({ play, pause, toggle })
                 v-if="playing"
                 class="music-icon h-5 w-5"
                 viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
             >
 
             </svg>
