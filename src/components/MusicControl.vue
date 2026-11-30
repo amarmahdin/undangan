@@ -90,7 +90,7 @@ defineExpose({ play, pause, toggle })
                 stroke-linejoin="round"
             />
             <circle cx="7" cy="18" r="2.4" fill="currentColor" stroke="none" />
-        
+            <circle cx="17" cy="16" r="2.4" fill="currentColor" stroke="none" />
             </svg>
         </span>
     </button>
