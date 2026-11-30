@@ -86,7 +86,11 @@ defineExpose({ play, pause, toggle })
             >
             <path
                 d="M9 18V6l10-2v12"
+                stroke-linecap="round"
+                stroke-linejoin="round"
             />
+            <circle cx="7" cy="18" r="2.4" fill="currentColor" stroke="none" />
+        
             </svg>
         </span>
     </button>
