@@ -133,7 +133,7 @@ defineExpose({ play, pause, toggle })
 
 @media (prefers-reduced-motion: reduce) {
     .music-icon {
-        
+        animation: none;
     }
 }
 </style>
