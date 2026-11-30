@@ -118,4 +118,8 @@ defineExpose({ play, pause, toggle })
 .music-icon {
     animation: music-pulse 1.8s ease-in-out infinite;
 }
+
+@keyframes music-pulse {
+    
+}
 </style>
