@@ -113,3 +113,7 @@ defineExpose({ play, pause, toggle })
         </span>
     </button>
 </template>
+
+<style scoped>
+
+</style>
