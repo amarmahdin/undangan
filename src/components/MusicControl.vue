@@ -108,6 +108,7 @@ defineExpose({ play, pause, toggle })
             />
             <circle cx="7" cy="18" r="2.4" fill="currentColor" stroke="none" opacity="0.55" />
             <circle cx="17" cy="16" r="2.4" fill="currentColor" stroke="none" opacity="0.55" />
+            <path d="M4 5l16 14" stroke-linecap="round" />
             </svg>
         </span>
     </button>
