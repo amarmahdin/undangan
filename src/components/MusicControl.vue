@@ -103,6 +103,8 @@ defineExpose({ play, pause, toggle })
             <path
                 d="M9 18V6l10-2v12"
                 stroke-linecap="round"
+                stroke-linejoin="round"
+                opacity="0.55"
             />
             </svg>
         </span>
