@@ -6,3 +6,9 @@ defineProps({
     story: { type: Object, required: true },
 })
 </script>
+
+<template>
+    <section class="burgundy-luxe px-5 py-16 sm:py-24">
+
+    </section>
+</template>
