@@ -14,6 +14,11 @@ defineProps({
                 <p class="text-center font-display text-xs tracking-[0.3em] text-gold uppercase">
                     {{ story.title }}
                 </p>
+                <h3
+                    v-if="story.subtitle"
+                >
+                    
+                </h3>
             </Reveal>
         </div>
     </section>
