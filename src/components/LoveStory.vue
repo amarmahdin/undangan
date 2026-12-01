@@ -18,7 +18,7 @@ defineProps({
                     v-if="story.subtitle"
                     class="mt-3 text-center font-script text-[clamp(2.5rem,8vw,3.5rem)] leading-none text-champagne"
                 >
-                    
+                    {{ story.subtitle }}
                 </h3>
             </Reveal>
         </div>
