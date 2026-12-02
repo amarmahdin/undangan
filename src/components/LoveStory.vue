@@ -42,7 +42,9 @@ defineProps({
                                     class="flex h-9 w-9 items-center justify-center rounded-full border border-gold/50 bg-champagne text-burgundy shadow-[0_8px_20px_rgba(0,0,0,0.18)]"
                                     aria-hidden="true"
                                 >
+                                    <svg lass="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
 
+                                    </svg>
                                 </span>
                             </div>
                         </li>
