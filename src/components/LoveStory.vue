@@ -28,6 +28,10 @@ defineProps({
                     class="pointer-events-none absolute bottom-4 left-[1.35rem] top-4 w-px bg-gradient-to-b from-gold/70 via-champagne/45 to-gold/20 sm:left-[1.6rem]"
                     aria-hidden="true"
                 />
+
+                <ol class="space-y-6 sm:space-y-8">
+
+                </ol>
             </div>
         </div>
     </section>
