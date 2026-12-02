@@ -37,7 +37,9 @@ defineProps({
                         :delay="100 + i * 140"
                     >
                         <li class="relative flex gap-4 sm:gap-5">
+                            <div class="relative z-[1] mt-5 flex shrink-0 flex-col items-center">
 
+                            </div>
                         </li>
                     </Reveal>
                 </ol>
