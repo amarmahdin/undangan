@@ -43,7 +43,9 @@ defineProps({
                                     aria-hidden="true"
                                 >
                                     <svg lass="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
-
+                                        <path
+                                            d="M12 21s-6.2-4.35-9.1-8.1C1.1 10.6 1.4 7.3 3.8 5.5c2-1.5 4.7-1.1 6.3.7L12 8.3l1.9-2.1c1.6-1.8 4.3-2.2 6.3-.7 2.4 1.8 2.7 5.1.9 7.4C18.2 16.65 12 21 12 21z"
+                                        />
                                     </svg>
                                 </span>
                             </div>
