@@ -30,7 +30,11 @@ defineProps({
                 />
 
                 <ol class="space-y-6 sm:space-y-8">
+                    <Reveal
+                        v-for="(item, i) in story.items"
+                    >
 
+                    </Reveal>
                 </ol>
             </div>
         </div>
