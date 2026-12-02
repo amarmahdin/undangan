@@ -34,6 +34,7 @@ defineProps({
                         v-for="(item, i) in story.items"
                         :key="i"
                         from="soft"
+                        :delay="100 + i * 140"
                     >
 
                     </Reveal>
