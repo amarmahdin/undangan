@@ -36,7 +36,9 @@ defineProps({
                         from="soft"
                         :delay="100 + i * 140"
                     >
+                        <li class="relative flex gap-4 sm:gap-5">
 
+                        </li>
                     </Reveal>
                 </ol>
             </div>
