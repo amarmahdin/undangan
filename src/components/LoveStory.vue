@@ -20,6 +20,7 @@ defineProps({
                 >
                     {{ story.subtitle }}
                 </h3>
+                <Ornament class="mx-auto mt-5 w-28 text-gold/80" />
             </Reveal>
         </div>
     </section>
