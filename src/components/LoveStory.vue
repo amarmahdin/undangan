@@ -24,7 +24,10 @@ defineProps({
             </Reveal>
 
             <div class="relative mt-12 pl-2 sm:pl-4">
-
+                <div
+                    class="pointer-events-none absolute bottom-4 left-[1.35rem] top-4 w-px bg-gradient-to-b from-gold/70 via-champagne/45 to-gold/20 sm:left-[1.6rem]"
+                    aria-hidden="true"
+                />
             </div>
         </div>
     </section>
