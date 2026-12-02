@@ -22,6 +22,10 @@ defineProps({
                 </h3>
                 <Ornament class="mx-auto mt-5 w-28 text-gold/80" />
             </Reveal>
+
+            <div class="relative mt-12 pl-2 sm:pl-4">
+
+            </div>
         </div>
     </section>
 </template>
