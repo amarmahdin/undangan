@@ -49,6 +49,12 @@ defineProps({
                                     </svg>
                                 </span>
                             </div>
+
+                            <article
+                                class="love-card relative min-w-0 flex-1 rounded-2xl bg-[rgba(255,252,247,0.96)] px-5 py-5 text-ink sm:px-7 sm:py-6"
+                            >
+
+                            </article>
                         </li>
                     </Reveal>
                 </ol>
