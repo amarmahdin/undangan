@@ -53,7 +53,10 @@ defineProps({
                             <article
                                 class="love-card relative min-w-0 flex-1 rounded-2xl bg-[rgba(255,252,247,0.96)] px-5 py-5 text-ink sm:px-7 sm:py-6"
                             >
-
+                            <span
+                                class="love-card-arrow absolute left-[-7px] top-7 h-3.5 w-3.5 rotate-45 bg-[rgba(255,252,247,0.96)]"
+                                aria-hidden="true"
+                            />
                             </article>
                         </li>
                     </Reveal>
