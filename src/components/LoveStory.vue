@@ -38,7 +38,12 @@ defineProps({
                     >
                         <li class="relative flex gap-4 sm:gap-5">
                             <div class="relative z-[1] mt-5 flex shrink-0 flex-col items-center">
+                                <span
+                                    class="flex h-9 w-9 items-center justify-center rounded-full border border-gold/50 bg-champagne text-burgundy shadow-[0_8px_20px_rgba(0,0,0,0.18)]"
+                                    aria-hidden="true"
+                                >
 
+                                </span>
                             </div>
                         </li>
                     </Reveal>
