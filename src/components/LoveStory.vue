@@ -76,6 +76,7 @@ defineProps({
 
 <style scoped>
 .love-card{
-    
+    border: 1px solid rgba(201, 163, 106, 0.28);
+  
 }
 </style>
