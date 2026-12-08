@@ -21,4 +21,8 @@ async function copyNumber(number) {
     copied.value = ''
   }
 }
+
+function formatAccount(number) {
+  
+}
 </script>
