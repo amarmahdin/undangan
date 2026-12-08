@@ -18,7 +18,7 @@ async function copyNumber(number) {
         if (copied.value === value) copied.value = ''
     }, 2000)
   } catch {
-
+    copied.value = ''
   }
 }
 </script>
