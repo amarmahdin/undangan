@@ -10,6 +10,6 @@ defineProps({
 const copied = ref('')
 
 async function copyNumber(number) {
-  
+  const value = String(number).replace(/\s+/g, '')
 }
 </script>
