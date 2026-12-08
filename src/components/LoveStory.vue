@@ -81,6 +81,6 @@ defineProps({
 }
 
 .love-card-arrow {
-    
+    box-shadow: -1px 1px 0 rgba(201, 163, 106, 0.2);
 }
 </style>
