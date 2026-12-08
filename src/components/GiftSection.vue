@@ -11,5 +11,10 @@ const copied = ref('')
 
 async function copyNumber(number) {
   const value = String(number).replace(/\s+/g, '')
+  try {
+    await navigator.clipboard.writeText(value)
+  } catch {
+
+  }
 }
 </script>
