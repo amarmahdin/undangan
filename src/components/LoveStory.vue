@@ -63,7 +63,7 @@ defineProps({
                                 class="font-display text-[15px] leading-relaxed text-burgundy/90 sm:text-base"
                                 :class="p > 0 ? 'mt-4' : ''"
                             >
-
+                                {{ paragraph }}
                             </p>
                             </article>
                         </li>
