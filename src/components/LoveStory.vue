@@ -75,5 +75,7 @@ defineProps({
 </template>
 
 <style scoped>
-
+.love-card{
+    
+}
 </style>
