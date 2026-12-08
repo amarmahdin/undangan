@@ -23,6 +23,6 @@ async function copyNumber(number) {
 }
 
 function formatAccount(number) {
-  
+  return String(number).replace(/(\d{4})(?=\d)/g, '$1 ').trim()
 }
 </script>
