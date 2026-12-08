@@ -8,4 +8,8 @@ defineProps({
 })
 
 const copied = ref('')
+
+async function copyNumber(number) {
+  
+}
 </script>
