@@ -57,6 +57,11 @@ defineProps({
                                 class="love-card-arrow absolute left-[-7px] top-7 h-3.5 w-3.5 rotate-45 bg-[rgba(255,252,247,0.96)]"
                                 aria-hidden="true"
                             />
+                            <p
+                                v-for="(paragraph, p) in item.paragraphs"
+                            >
+
+                            </p>
                             </article>
                         </li>
                     </Reveal>
