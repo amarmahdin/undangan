@@ -75,8 +75,12 @@ defineProps({
 </template>
 
 <style scoped>
-.love-card{
+.love-card {
     border: 1px solid rgba(201, 163, 106, 0.28);
     box-shadow: 0 16px 36px rgba(48, 16, 24, 0.18);
+}
+
+.love-card-arrow {
+    
 }
 </style>
