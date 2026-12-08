@@ -4,5 +4,6 @@ import Reveal from './Reveal.vue'
 
 defineProps({
   gifts: { type: Object, required: true },
+  asset: { type: Function, required: true },
 })
 </script>
