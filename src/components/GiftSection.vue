@@ -14,6 +14,9 @@ async function copyNumber(number) {
   try {
     await navigator.clipboard.writeText(value)
     copied.value = value
+    window.setTimeout(() => {
+        
+    })
   } catch {
 
   }
