@@ -59,6 +59,7 @@ defineProps({
                             />
                             <p
                                 v-for="(paragraph, p) in item.paragraphs"
+                                :key="p"
                             >
 
                             </p>
