@@ -16,7 +16,7 @@ async function copyNumber(number) {
     copied.value = value
     window.setTimeout(() => {
         if (copied.value === value) copied.value = ''
-    })
+    }, 2000)
   } catch {
 
   }
