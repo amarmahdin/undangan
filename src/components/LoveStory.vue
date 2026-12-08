@@ -60,6 +60,8 @@ defineProps({
                             <p
                                 v-for="(paragraph, p) in item.paragraphs"
                                 :key="p"
+                                class="font-display text-[15px] leading-relaxed text-burgundy/90 sm:text-base"
+                                :class="p > 0 ? 'mt-4' : ''"
                             >
 
                             </p>
