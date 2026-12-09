@@ -35,7 +35,7 @@ function formatAccount(number) {
           Wedding Gift
         </p>
         <h3 class="mt-3 text-center font-display text-2xl tracking-[0.12em] text-burgundy uppercase sm:text-3xl">
-         
+          {{ gifts.title }}
         </h3>
       </Reveal>
     </div>
