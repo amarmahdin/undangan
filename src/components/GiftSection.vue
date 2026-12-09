@@ -34,6 +34,9 @@ function formatAccount(number) {
         <p class="text-center font-display text-xs tracking-[0.3em] text-gold-deep uppercase">
           Wedding Gift
         </p>
+        <h3 class="mt-3 text-center font-display text-2xl tracking-[0.12em] text-burgundy uppercase sm:text-3xl">
+         
+        </h3>
       </Reveal>
     </div>
   </section>
