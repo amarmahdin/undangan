@@ -29,6 +29,8 @@ function formatAccount(number) {
 
 <template>
   <section class="section-luxury relative px-5 py-16 sm:py-20">
+    <div class="relative z-[1] mx-auto max-w-3xl">
 
+    </div>
   </section>
 </template>
