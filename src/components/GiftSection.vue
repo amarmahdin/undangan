@@ -38,7 +38,7 @@ function formatAccount(number) {
           {{ gifts.title }}
         </h3>
         <p class="mx-auto mt-4 max-w-xl text-center text-sm leading-relaxed text-muted sm:text-base">
-          
+          {{ gifts.note }}
         </p>
       </Reveal>
     </div>
