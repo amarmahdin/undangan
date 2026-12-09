@@ -30,8 +30,10 @@ function formatAccount(number) {
 <template>
   <section class="section-luxury relative px-5 py-16 sm:py-20">
     <div class="relative z-[1] mx-auto max-w-3xl">
-      <Reveal from="up">
-
+      <Reveal from="up">'
+        <p class="text-center font-display text-xs tracking-[0.3em] text-gold-deep uppercase">
+          Wedding Gift
+        </p>
       </Reveal>
     </div>
   </section>
