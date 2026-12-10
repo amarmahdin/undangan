@@ -78,7 +78,9 @@ function formatAccount(number) {
         :delay="160"
         class="mt-8"
       >
+        <div class="invite-panel mx-auto max-w-xs px-6 py-6 text-center">
 
+        </div>
       </Reveal>
     </div>
   </section>
