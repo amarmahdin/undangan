@@ -53,6 +53,9 @@ function formatAccount(number) {
             <p class="font-display text-xs tracking-[0.28em] text-gold-deep uppercase">
               {{ account.bank }}
             </p>
+            <p class="mt-4 font-display text-lg tabular-nums tracking-wide text-burgundy sm:text-xl">
+             
+            </p>
           </article>
         </Reveal>
       </div>
