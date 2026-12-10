@@ -82,6 +82,10 @@ function formatAccount(number) {
           <p class="font-display text-xs tracking-[0.28em] text-gold-deep uppercase">
             Scan QRIS
           </p>
+          <img
+            :src="asset(gifts.qris)"
+            alt="QRIS tanda kasih"
+          />
         </div>
       </Reveal>
     </div>
