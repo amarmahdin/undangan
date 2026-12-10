@@ -46,6 +46,8 @@ function formatAccount(number) {
         <Reveal
           v-for="(account, i) in gifts.accounts"
           :key="`${account.bank}-${account.number}`"
+          from="up"
+          :delay="80 + i * 100"
         >
 
         </Reveal>
