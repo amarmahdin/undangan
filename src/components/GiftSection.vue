@@ -57,6 +57,11 @@ function formatAccount(number) {
               {{ formatAccount(account.number) }}
             </p>
             <p class="mt-2 text-sm text-muted">a.n. {{ account.name }}</p>
+            <button 
+              type="button"
+            >
+
+            </button>
           </article>
         </Reveal>
       </div>
