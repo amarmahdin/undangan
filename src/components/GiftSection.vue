@@ -45,6 +45,7 @@ function formatAccount(number) {
       <div class="mt-10 grid gap-4 sm:grid-cols-2">
         <Reveal
           v-for="(account, i) in gifts.accounts"
+          :key="`${account.bank}-${account.number}`"
         >
 
         </Reveal>
