@@ -54,7 +54,7 @@ function formatAccount(number) {
               {{ account.bank }}
             </p>
             <p class="mt-4 font-display text-lg tabular-nums tracking-wide text-burgundy sm:text-xl">
-             
+              {{ formatAccount(account.number) }}
             </p>
           </article>
         </Reveal>
