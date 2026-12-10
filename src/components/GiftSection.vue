@@ -15,7 +15,7 @@ async function copyNumber(number) {
     await navigator.clipboard.writeText(value)
     copied.value = value
     window.setTimeout(() => {
-        if (copied.value === value) copied.value = ''
+      if (copied.value === value) copied.value = ''
     }, 2000)
   } catch {
     copied.value = ''
@@ -30,7 +30,7 @@ function formatAccount(number) {
 <template>
   <section class="section-luxury relative px-5 py-16 sm:py-20">
     <div class="relative z-[1] mx-auto max-w-3xl">
-      <Reveal from="up">'
+      <Reveal from="up">
         <p class="text-center font-display text-xs tracking-[0.3em] text-gold-deep uppercase">
           Wedding Gift
         </p>
@@ -57,7 +57,7 @@ function formatAccount(number) {
               {{ formatAccount(account.number) }}
             </p>
             <p class="mt-2 text-sm text-muted">a.n. {{ account.name }}</p>
-            <button 
+            <button
               type="button"
               class="mt-5 inline-flex min-h-11 cursor-pointer items-center justify-center rounded-full border border-burgundy/25 bg-burgundy px-6 py-2.5 font-display text-sm tracking-[0.14em] text-champagne uppercase transition duration-200 hover:bg-burgundy-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-burgundy active:scale-[0.98]"
               @click="copyNumber(account.number)"
