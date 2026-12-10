@@ -59,6 +59,7 @@ function formatAccount(number) {
             <p class="mt-2 text-sm text-muted">a.n. {{ account.name }}</p>
             <button 
               type="button"
+              class="mt-5 inline-flex min-h-11 cursor-pointer items-center justify-center rounded-full border border-burgundy/25 bg-burgundy px-6 py-2.5 font-display text-sm tracking-[0.14em] text-champagne uppercase transition duration-200 hover:bg-burgundy-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-burgundy active:scale-[0.98]"
             >
 
             </button>
