@@ -41,6 +41,10 @@ function formatAccount(number) {
           {{ gifts.note }}
         </p>
       </Reveal>
+
+      <div class="mt-10 grid gap-4 sm:grid-cols-2">
+
+      </div>
     </div>
   </section>
 </template>
