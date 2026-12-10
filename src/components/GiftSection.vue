@@ -51,7 +51,7 @@ function formatAccount(number) {
         >
           <article class="invite-panel h-full px-5 py-6 text-center sm:px-6">
             <p class="font-display text-xs tracking-[0.28em] text-gold-deep uppercase">
-             
+              {{ account.bank }}
             </p>
           </article>
         </Reveal>
