@@ -85,6 +85,8 @@ function formatAccount(number) {
           <img
             :src="asset(gifts.qris)"
             alt="QRIS tanda kasih"
+            class="mx-auto mt-4 w-full max-w-[220px] rounded-md"
+            
           />
         </div>
       </Reveal>
