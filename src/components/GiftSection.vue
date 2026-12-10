@@ -71,6 +71,12 @@ function formatAccount(number) {
           </article>
         </Reveal>
       </div>
+
+      <Reveal
+        v-if="gifts.qris"
+      >
+
+      </Reveal>
     </div>
   </section>
 </template>
