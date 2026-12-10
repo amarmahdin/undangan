@@ -79,7 +79,9 @@ function formatAccount(number) {
         class="mt-8"
       >
         <div class="invite-panel mx-auto max-w-xs px-6 py-6 text-center">
-
+          <p class="font-display text-xs tracking-[0.28em] text-gold-deep uppercase">
+            Scan QRIS
+          </p>
         </div>
       </Reveal>
     </div>
