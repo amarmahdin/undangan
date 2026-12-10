@@ -49,7 +49,9 @@ function formatAccount(number) {
           from="up"
           :delay="80 + i * 100"
         >
+          <article class="invite-panel h-full px-5 py-6 text-center sm:px-6">
 
+          </article>
         </Reveal>
       </div>
     </div>
