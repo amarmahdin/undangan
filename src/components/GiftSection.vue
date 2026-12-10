@@ -74,6 +74,8 @@ function formatAccount(number) {
 
       <Reveal
         v-if="gifts.qris"
+        from="scale"
+        :delay="160"
       >
 
       </Reveal>
