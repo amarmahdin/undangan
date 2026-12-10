@@ -43,7 +43,11 @@ function formatAccount(number) {
       </Reveal>
 
       <div class="mt-10 grid gap-4 sm:grid-cols-2">
+        <Reveal
+          v-for="(account, i) in gifts.accounts"
+        >
 
+        </Reveal>
       </div>
     </div>
   </section>
