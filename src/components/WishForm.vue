@@ -12,4 +12,5 @@ const props = defineProps({
 })
 
 const MAX_MESSAGE = 280
+const PAGE_SIZE = 8
 </script>
