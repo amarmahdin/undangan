@@ -10,4 +10,6 @@ import {
 const props = defineProps({
     asset: { type: Function, required: true },
 })
+
+const MAX_MESSAGE = 280
 </script>
