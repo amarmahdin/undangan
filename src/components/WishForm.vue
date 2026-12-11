@@ -16,6 +16,7 @@ const PAGE_SIZE = 8
 
 const form = reactive({
   name: '',
- 
+  attendance: 'hadir',
+  message: '',
 })
 </script>
