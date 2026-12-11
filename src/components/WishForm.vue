@@ -23,4 +23,6 @@ const form = reactive({
 const items = ref([])
 const loading = ref(true)
 const sending = ref(false)
+const status = ref('')
+const error = ref('')
 </script>
