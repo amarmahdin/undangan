@@ -32,5 +32,6 @@ let unsubscribe = null
 const attendanceLabel = {
     hadir: 'Insya Allah hadir',
     berhalangan: 'Mohon maaf, berhalangan',
+    ragu: 'Masih ragu',
 }
 </script>
