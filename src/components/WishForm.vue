@@ -51,7 +51,11 @@ function formatTime(value) {
             minute: '2-digit',
         })
     } catch {
-
+        return ''
     }
+}
+
+function isLong(message = '') {
+    
 }
 </script>
