@@ -30,6 +30,7 @@ const expanded = ref({})
 let unsubscribe = null
 
 const attendanceLabel = {
-    
+    hadir: 'Insya Allah hadir',
+    berhalangan: 'Mohon maaf, berhalangan',
 }
 </script>
