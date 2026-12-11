@@ -43,9 +43,11 @@ const messageLeft = computed(() => MAX_MESSAGE - form.message.length)
 function formatTime(value) {
     if (!value?.toDate) return ''
     try {
+        return value.toDate().toLocaleString('id-ID', {
 
+        })
     } catch {
-        
+
     }
 }
 </script>
