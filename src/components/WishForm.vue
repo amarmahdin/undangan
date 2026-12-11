@@ -36,5 +36,6 @@ const attendanceLabel = {
 }
 
 const configured = computed(() => isFirebaseConfigured(props.wishes.firebase))
+const visibleItems = computed(() => items.value.slice(0, visibleCount.value))
 
 </script>
