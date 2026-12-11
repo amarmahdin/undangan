@@ -19,4 +19,6 @@ const form = reactive({
   attendance: 'hadir',
   message: '',
 })
+
+const items = ref([])
 </script>
