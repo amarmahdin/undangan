@@ -25,4 +25,5 @@ const loading = ref(true)
 const sending = ref(false)
 const status = ref('')
 const error = ref('')
+const visibleCount = ref(PAGE_SIZE)
 </script>
