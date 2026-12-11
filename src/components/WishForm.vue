@@ -27,4 +27,5 @@ const status = ref('')
 const error = ref('')
 const visibleCount = ref(PAGE_SIZE)
 const expanded = ref({})
+let unsubscribe = null
 </script>
