@@ -34,4 +34,7 @@ const attendanceLabel = {
     berhalangan: 'Mohon maaf, berhalangan',
     ragu: 'Masih ragu',
 }
+
+const configured = computed(() => isFirebaseConfigured(props.wishes.firebase))
+
 </script>
