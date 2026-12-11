@@ -41,6 +41,6 @@ const hasMore = computed(() => items.value.length > visibleCount.value)
 const messageLeft = computed(() => MAX_MESSAGE - form.message.length)
 
 function formatTime(value) {
-    
+    if (!value?.toDate) return ''
 }
 </script>
