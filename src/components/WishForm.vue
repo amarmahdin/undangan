@@ -40,4 +40,7 @@ const visibleItems = computed(() => items.value.slice(0, visibleCount.value))
 const hasMore = computed(() => items.value.length > visibleCount.value)
 const messageLeft = computed(() => MAX_MESSAGE - form.message.length)
 
+function formatTime(value) {
+    
+}
 </script>
