@@ -46,6 +46,7 @@ function formatTime(value) {
         return value.toDate().toLocaleString('id-ID', {
             day: 'numeric',
             month: 'short',
+            year: 'numeric',
         })
     } catch {
 
