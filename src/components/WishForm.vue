@@ -26,4 +26,5 @@ const sending = ref(false)
 const status = ref('')
 const error = ref('')
 const visibleCount = ref(PAGE_SIZE)
+const expanded = ref({})
 </script>
