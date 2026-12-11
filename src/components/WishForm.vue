@@ -28,4 +28,8 @@ const error = ref('')
 const visibleCount = ref(PAGE_SIZE)
 const expanded = ref({})
 let unsubscribe = null
+
+const attendanceLabel = {
+    
+}
 </script>
