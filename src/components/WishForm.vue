@@ -21,4 +21,6 @@ const form = reactive({
 })
 
 const items = ref([])
+const loading = ref(true)
+const sending = ref(false)
 </script>
