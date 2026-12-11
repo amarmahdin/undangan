@@ -44,7 +44,8 @@ function formatTime(value) {
     if (!value?.toDate) return ''
     try {
         return value.toDate().toLocaleString('id-ID', {
-
+            day: 'numeric',
+            month: 'short',
         })
     } catch {
 
