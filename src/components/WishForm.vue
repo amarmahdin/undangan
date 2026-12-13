@@ -65,4 +65,8 @@ function toggleExpand(id) {
         [id]: !expanded.value[id],
     }
 }
+
+function showMore() {
+  
+}
 </script>
