@@ -67,6 +67,6 @@ function toggleExpand(id) {
 }
 
 function showMore() {
-  
+    visibleCount.value += PAGE_SIZE
 }
 </script>
