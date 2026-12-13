@@ -71,6 +71,6 @@ function showMore() {
 }
 
 async function submitWish() {
-    
+    const name = form.name.trim()
 }
 </script>
