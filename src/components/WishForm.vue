@@ -72,5 +72,6 @@ function showMore() {
 
 async function submitWish() {
     const name = form.name.trim()
+    const message = form.message.trim()
 }
 </script>
