@@ -69,4 +69,8 @@ function toggleExpand(id) {
 function showMore() {
     visibleCount.value += PAGE_SIZE
 }
+
+async function submitWish() {
+    
+}
 </script>
