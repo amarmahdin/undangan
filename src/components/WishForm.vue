@@ -56,6 +56,6 @@ function formatTime(value) {
 }
 
 function isLong(message = '') {
-    
+    return String(message).length > 140 || String(message).split('\n').length > 3
 }
 </script>
