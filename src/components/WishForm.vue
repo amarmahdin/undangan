@@ -61,7 +61,8 @@ function isLong(message = '') {
 
 function toggleExpand(id) {
     expanded.value = {
-        
+        ...expanded.value,
+        [id]: !expanded.value[id],
     }
 }
 </script>
