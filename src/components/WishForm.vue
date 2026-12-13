@@ -80,9 +80,11 @@ async function submitWish() {
     error.value = ''
 
     try {
-
+        if (configured.value) {
+            
+        }
     } catch {
-        
+
     }
 }
 </script>
