@@ -86,6 +86,8 @@ async function submitWish() {
                 attendance: form.attendance,
                 message,
             })
+            form.name = ''
+            form.message = ''
         }
     } catch {
 
