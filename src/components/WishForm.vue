@@ -83,6 +83,7 @@ async function submitWish() {
         if (configured.value) {
             await saveWish(props.wishes.firebase, {
                 name,
+                attendance: form.attendance,
             })
         }
     } catch {
