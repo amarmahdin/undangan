@@ -77,5 +77,6 @@ async function submitWish() {
 
     sending.value = true
     status.value = ''
+    error.value = ''
 }
 </script>
