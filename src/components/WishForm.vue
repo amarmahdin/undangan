@@ -89,7 +89,8 @@ async function submitWish() {
             form.name = ''
             form.message = ''
             form.attendance = 'hadir'
-            visibleCount.value = PAGE_SIZE
+            visibleCount.value = PAGE_SIZE 
+            status.value = 'Terima kasih, ucapan Anda sudah tampil di bawah.'
         }
     } catch {
 
