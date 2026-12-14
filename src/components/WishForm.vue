@@ -99,7 +99,7 @@ async function submitWish() {
             '',
             'Ucapan:',
             message,
-        ]
+        ].join('\n')
     }
 }
 </script>
