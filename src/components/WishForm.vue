@@ -97,6 +97,8 @@ async function submitWish() {
             `Assalamu'alaikum, saya *${name}*`,
             `Konfirmasi: ${attendanceLabel[form.attendance] || form.attendance}`,
             '',
+            'Ucapan:',
+            message,
         ]
     }
 }
