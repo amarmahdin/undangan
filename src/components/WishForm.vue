@@ -100,6 +100,8 @@ async function submitWish() {
             'Ucapan:',
             message,
         ].join('\n')
+        const url = `https://wa.me/${props.wishes.whatsapp}?text=${encodeURIComponent(text)}`
+        
     }
 }
 </script>
