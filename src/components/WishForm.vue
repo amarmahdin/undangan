@@ -88,6 +88,8 @@ async function submitWish() {
             })
             form.name = ''
             form.message = ''
+            form.attendance = 'hadir'
+            visibleCount.value = PAGE_SIZE
         }
     } catch {
 
