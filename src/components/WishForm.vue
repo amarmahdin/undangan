@@ -101,7 +101,7 @@ async function submitWish() {
             message,
         ].join('\n')
         const url = `https://wa.me/${props.wishes.whatsapp}?text=${encodeURIComponent(text)}`
-        
+        window.open(url, '_blank', 'noopener,noreferrer')
     }
 }
 </script>
