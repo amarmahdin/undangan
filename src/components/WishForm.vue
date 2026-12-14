@@ -95,6 +95,8 @@ async function submitWish() {
     } catch {
         const text = [
             `Assalamu'alaikum, saya *${name}*`,
+            `Konfirmasi: ${attendanceLabel[form.attendance] || form.attendance}`,
+        
         ]
     }
 }
