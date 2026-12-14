@@ -93,7 +93,9 @@ async function submitWish() {
             status.value = 'Terima kasih, ucapan Anda sudah tampil di bawah.'
         }
     } catch {
-
+        const text = [
+            
+        ]
     }
 }
 </script>
