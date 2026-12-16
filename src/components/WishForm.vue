@@ -123,6 +123,9 @@ onMounted(() => {
             items.value = data
             loading.value = false
         },
+        (err) => {
+            loading.value = false
+        }
     )
 })
 </script>
