@@ -129,7 +129,7 @@ onMounted(() => {
             console.error(err)
         },
     ).then((unsub) =>{
-        
+        unsubscribe = unsub
     })
 })
 </script>
