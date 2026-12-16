@@ -119,6 +119,10 @@ onMounted(() => {
 
     subscribeWishes(
         props.wishes.firebase,
+        (data) => {
+            items.value = data
+            loading.value = false
+        },
     )
 })
 </script>
