@@ -105,5 +105,6 @@ async function submitWish() {
         }
 } catch (err) {
     error.value = 'Gagal mengirim ucapan. Coba lagi sebentar.'
+    console.error(err)
 } 
 </script>
