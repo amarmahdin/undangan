@@ -143,7 +143,7 @@ onBeforeUnmount(() => {
         <div class="mx-auto max-w-2xl">
             <Reveal from="up">
                 <p class="text-center font-display text-xs tracking-[0.3em] text-gold uppercase">
-
+                    Guestbook
                 </p>
             </Reveal>
         </div>
