@@ -146,7 +146,7 @@ onBeforeUnmount(() => {
                     Guestbook
                 </p>
                 <h3 class="mt-3 text-center font-display text-2xl tracking-[0.12em] text-champagne uppercase sm:text-3xl">
-                    
+                    {{ wishes.title }}
                 </h3>
             </Reveal>
         </div>
