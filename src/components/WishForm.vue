@@ -113,7 +113,8 @@ async function submitWish() {
 
 onMounted(() => {
     if (!configured.value) {
-        
+        loading.value = false
+        return
     }
 })
 </script>
