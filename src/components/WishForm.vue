@@ -134,6 +134,6 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
-    
+    unsubscribe?.()
 })
 </script>
