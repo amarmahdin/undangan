@@ -80,33 +80,34 @@ async function submitWish() {
     error.value = ''
 
     try {
-        if (configured.value) {
-            await saveWish(props.wishes.firebase, {
-                name,
-                attendance: form.attendance,
-                message,
-            })
-            form.name = ''
-            form.message = ''
-            form.attendance = 'hadir'
-            visibleCount.value = PAGE_SIZE 
-            status.value = 'Terima kasih, ucapan Anda sudah tampil di bawah.'
-        } else {
-            const text = [
-                `Assalamu'alaikum, saya *${name}*`,
-                `Konfirmasi: ${attendanceLabel[form.attendance] || form.attendance}`,
-                '',
-                'Ucapan:',
-                message,
-            ].join('\n')
-            const url = `https://wa.me/${props.wishes.whatsapp}?text=${encodeURIComponent(text)}`
-            window.open(url, '_blank', 'noopener,noreferrer')
-            status.value = 'Membuka WhatsApp...'
-        }
-} catch (err) {
+    if (configured.value) {
+        await saveWish(props.wishes.firebase, {
+        name,
+        attendance: form.attendance,
+        message,
+        })
+        form.name = ''
+        form.message = ''
+        form.attendance = 'hadir'
+        visibleCount.value = PAGE_SIZE
+        status.value = 'Terima kasih, ucapan Anda sudah tampil di bawah.'
+    } else {
+        const text = [
+        `Assalamu'alaikum, saya *${name}*`,
+        `Konfirmasi: ${attendanceLabel[form.attendance] || form.attendance}`,
+        '',
+        'Ucapan:',
+        message,
+        ].join('\n')
+        const url = `https://wa.me/${props.wishes.whatsapp}?text=${encodeURIComponent(text)}`
+        window.open(url, '_blank', 'noopener,noreferrer')
+        status.value = 'Membuka WhatsApp...'
+    }
+    } catch (err) {
     error.value = 'Gagal mengirim ucapan. Coba lagi sebentar.'
     console.error(err)
-} finally {
+    } finally {
     sending.value = false
+    }
 }
 </script>
