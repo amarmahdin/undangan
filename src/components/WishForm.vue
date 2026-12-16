@@ -125,6 +125,7 @@ onMounted(() => {
         },
         (err) => {
             loading.value = false
+            error.value = 'Tidak bisa memuat ucapan. Periksa konfigurasi Firebase.'
         }
     )
 })
