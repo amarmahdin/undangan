@@ -145,6 +145,9 @@ onBeforeUnmount(() => {
                 <p class="text-center font-display text-xs tracking-[0.3em] text-gold uppercase">
                     Guestbook
                 </p>
+                <h3 class="mt-3 text-center font-display text-2xl tracking-[0.12em] text-champagne uppercase sm:text-3xl">
+                    
+                </h3>
             </Reveal>
         </div>
     </section>
