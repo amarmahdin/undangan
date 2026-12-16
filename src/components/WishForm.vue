@@ -127,7 +127,9 @@ onMounted(() => {
             loading.value = false
             error.value = 'Tidak bisa memuat ucapan. Periksa konfigurasi Firebase.'
             console.error(err)
-        }
-    )
+        },
+    ).then((unsub) =>{
+        
+    })
 })
 </script>
