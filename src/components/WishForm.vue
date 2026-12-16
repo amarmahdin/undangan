@@ -91,18 +91,19 @@ async function submitWish() {
             form.attendance = 'hadir'
             visibleCount.value = PAGE_SIZE 
             status.value = 'Terima kasih, ucapan Anda sudah tampil di bawah.'
+        } else {
+            const text = [
+                `Assalamu'alaikum, saya *${name}*`,
+                `Konfirmasi: ${attendanceLabel[form.attendance] || form.attendance}`,
+                '',
+                'Ucapan:',
+                message,
+            ].join('\n')
+            const url = `https://wa.me/${props.wishes.whatsapp}?text=${encodeURIComponent(text)}`
+            window.open(url, '_blank', 'noopener,noreferrer')
+            status.value = 'Membuka WhatsApp...'
         }
-    } catch {
-        const text = [
-            `Assalamu'alaikum, saya *${name}*`,
-            `Konfirmasi: ${attendanceLabel[form.attendance] || form.attendance}`,
-            '',
-            'Ucapan:',
-            message,
-        ].join('\n')
-        const url = `https://wa.me/${props.wishes.whatsapp}?text=${encodeURIComponent(text)}`
-        window.open(url, '_blank', 'noopener,noreferrer')
-        status.value = 'Membuka WhatsApp...'
-    }
-}
+} catch (err) {
+    
+} 
 </script>
