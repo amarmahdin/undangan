@@ -104,6 +104,6 @@ async function submitWish() {
             status.value = 'Membuka WhatsApp...'
         }
 } catch (err) {
-    
+    error.value = 'Gagal mengirim ucapan. Coba lagi sebentar.'
 } 
 </script>
