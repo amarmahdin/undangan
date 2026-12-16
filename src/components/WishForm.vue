@@ -110,4 +110,8 @@ async function submitWish() {
     sending.value = false
     }
 }
+
+onMounted(() => {
+    
+})
 </script>
