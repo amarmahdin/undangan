@@ -140,6 +140,8 @@ onBeforeUnmount(() => {
 
 <template>
     <section class="burgundy-luxe px-5 py-16 sm:py-20">
+        <div class="mx-auto max-w-2xl">
 
+        </div>
     </section>
 </template>
