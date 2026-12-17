@@ -149,7 +149,7 @@ onBeforeUnmount(() => {
                     {{ wishes.title }}
                 </h3>
                 <p class="mx-auto mt-4 max-w-xl text-center text-sm leading-relaxed text-champagne/75 sm:text-base">
-                
+                    {{ wishes.note }}
                 </p>
             </Reveal>
         </div>
