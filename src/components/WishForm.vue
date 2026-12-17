@@ -152,10 +152,11 @@ onBeforeUnmount(() => {
                     {{ wishes.note }}
                 </p>
             </Reveal>
- 
+
             <Reveal from="up" :delay="120">
                 <form
                     class="invite-panel mt-10 space-y-5 px-5 py-8 sm:px-8"
+                    @submit.prevent="submitWish"
                 >
 
                 </form>>
