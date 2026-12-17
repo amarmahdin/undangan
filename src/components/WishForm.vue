@@ -163,7 +163,7 @@ onBeforeUnmount(() => {
                             for="wish-name"
                             class="block font-display text-xs tracking-[0.18em] text-burgundy uppercase"
                         >
-
+                            Nama
                         </label>
                     </div>
                 </form>>
