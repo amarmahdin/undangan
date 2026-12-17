@@ -159,7 +159,11 @@ onBeforeUnmount(() => {
                     @submit.prevent="submitWish"
                 >
                     <div>
-                        
+                        <label
+                            for="wish-name"
+                        >
+
+                        </label>
                     </div>
                 </form>>
             </Reveal>
