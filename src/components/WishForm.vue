@@ -148,6 +148,9 @@ onBeforeUnmount(() => {
                 <h3 class="mt-3 text-center font-display text-2xl tracking-[0.12em] text-champagne uppercase sm:text-3xl">
                     {{ wishes.title }}
                 </h3>
+                <p class="mx-auto mt-4 max-w-xl text-center text-sm leading-relaxed text-champagne/75 sm:text-base">
+                
+                </p>
             </Reveal>
         </div>
     </section>
