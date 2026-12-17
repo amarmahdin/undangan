@@ -158,7 +158,9 @@ onBeforeUnmount(() => {
                     class="invite-panel mt-10 space-y-5 px-5 py-8 sm:px-8"
                     @submit.prevent="submitWish"
                 >
-
+                    <div>
+                        
+                    </div>
                 </form>>
             </Reveal>
         </div>
