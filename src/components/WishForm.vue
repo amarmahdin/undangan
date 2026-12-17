@@ -152,6 +152,10 @@ onBeforeUnmount(() => {
                     {{ wishes.note }}
                 </p>
             </Reveal>
+ 
+            <Reveal from="up" :delay="120">
+
+            </Reveal>
         </div>
     </section>
 </template>
