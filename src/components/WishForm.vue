@@ -176,6 +176,10 @@ onBeforeUnmount(() => {
                             class="mt-2 w-full rounded-md border border-gold/35 bg-white/80 px-4 py-3 text-ink outline-none transition focus:border-burgundy focus:ring-2 focus:ring-burgundy/15"
                         />
                     </div>
+
+                    <fieldset>
+                        
+                    </fieldset>
                 </form>>
             </Reveal>
         </div>
