@@ -210,6 +210,7 @@ onBeforeUnmount(() => {
                         <div class="flex items-end justify-between gap-3">
                             <label
                                 for="wish-message"
+                                class="block font-display text-xs tracking-[0.18em] text-burgundy uppercase"
                             >
                                 
                             </label>
