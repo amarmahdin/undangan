@@ -169,6 +169,8 @@ onBeforeUnmount(() => {
                             id="wish-name"
                             v-model="form.name"
                             type="text"
+                            required
+                            maxlength="80"
                         />
                     </div>
                 </form>>
