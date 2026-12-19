@@ -190,7 +190,9 @@ onBeforeUnmount(() => {
                                 ]"
                                 :key="option.value"
                                 class="flex cursor-pointer items-center justify-center rounded-full border px-3 py-2.5 text-sm transition"
-                
+                                :class="
+                                    form.attendance === option.value
+                                "
                             >
 
                             </label>
