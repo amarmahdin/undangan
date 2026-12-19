@@ -196,6 +196,9 @@ onBeforeUnmount(() => {
                                     : 'border-gold/35 bg-white/80 text-ink hover:border-burgundy hover:bg-burgundy/10'
                                 "
                             >
+                                <input
+                                    v-model="form.attendance"
+                                />
 
                             </label>
                         </div>
