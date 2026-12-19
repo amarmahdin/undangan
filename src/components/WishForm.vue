@@ -171,6 +171,8 @@ onBeforeUnmount(() => {
                             type="text"
                             required
                             maxlength="80"
+                            autocomplete="name"
+                            placeholder="Nama lengkap Anda"
                         />
                     </div>
                 </form>>
