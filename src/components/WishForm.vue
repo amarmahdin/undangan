@@ -214,6 +214,7 @@ onBeforeUnmount(() => {
                             >
                                 Ucapan
                             </label>
+                            <span class="text-[11px] text-muted">{{ messageLeft }} karakter</span>
                         </div>
                     </div>
                 </form>
