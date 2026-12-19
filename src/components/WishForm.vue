@@ -202,7 +202,7 @@ onBeforeUnmount(() => {
                                     class="sr-only"
                                     :value="option.value"
                                 />
-
+                                {{ option.label }}
                             </label>
                         </div>
                     </fieldset>
