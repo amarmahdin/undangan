@@ -198,6 +198,8 @@ onBeforeUnmount(() => {
                             >
                                 <input
                                     v-model="form.attendance"
+                                    type="radio"
+                                    class="sr-only"
                                 />
 
                             </label>
