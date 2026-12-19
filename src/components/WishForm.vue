@@ -188,6 +188,7 @@ onBeforeUnmount(() => {
                                     { value: 'berhalangan', label: 'Berhalangan' },
                                     { value: 'ragu', label: 'Masih Ragu' },
                                 ]"
+                                :key="option.value"
                             >
 
                             </label>
