@@ -178,9 +178,11 @@ onBeforeUnmount(() => {
                     </div>
 
                     <fieldset>
-                        
+                        <legend class="font-display text-xs tracking-[0.18em] text-burgundy uppercase">
+                        Kehadiran
+                    </legend>
                     </fieldset>
-                </form>>
+                </form>
             </Reveal>
         </div>
     </section>
