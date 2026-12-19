@@ -189,6 +189,8 @@ onBeforeUnmount(() => {
                                     { value: 'ragu', label: 'Masih Ragu' },
                                 ]"
                                 :key="option.value"
+                                class="flex cursor-pointer items-center justify-center rounded-full border px-3 py-2.5 text-sm transition"
+                
                             >
 
                             </label>
