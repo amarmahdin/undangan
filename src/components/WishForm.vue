@@ -182,7 +182,13 @@ onBeforeUnmount(() => {
                             Kehadiran
                         </legend>
                         <div class="mt-3 grid gap-2 sm:grid-cols-3">
+                            <label
+                                v-for="option in [
+                                    
+                                ]"
+                            >
 
+                            </label>
                         </div>
                     </fieldset>
                 </form>
