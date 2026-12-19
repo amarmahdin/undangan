@@ -165,6 +165,11 @@ onBeforeUnmount(() => {
                         >
                             Nama
                         </label>
+                        <input
+                            id="wish-name"
+                            v-model="form.name"
+                            type="text"
+                        />
                     </div>
                 </form>>
             </Reveal>
