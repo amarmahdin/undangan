@@ -184,7 +184,8 @@ onBeforeUnmount(() => {
                         <div class="mt-3 grid gap-2 sm:grid-cols-3">
                             <label
                                 v-for="option in [
-                                    
+                                    { value: 'hadir', label: 'Hadir' },
+                  
                                 ]"
                             >
 
