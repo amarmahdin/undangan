@@ -208,7 +208,11 @@ onBeforeUnmount(() => {
                     </fieldset>
                     <div>
                         <div class="flex items-end justify-between gap-3">
-
+                            <label
+                                for="wish-message"
+                            >
+                                
+                            </label>
                         </div>
                     </div>
                 </form>
