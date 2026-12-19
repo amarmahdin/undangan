@@ -192,6 +192,8 @@ onBeforeUnmount(() => {
                                 class="flex cursor-pointer items-center justify-center rounded-full border px-3 py-2.5 text-sm transition"
                                 :class="
                                     form.attendance === option.value
+                                    ? 'border-burgundy bg-burgundy text-champagne'
+                                    : 'border-gold/35 bg-white/80 text-ink hover:border-burgundy hover:bg-burgundy/10'
                                 "
                             >
 
