@@ -185,6 +185,7 @@ onBeforeUnmount(() => {
                             <label
                                 v-for="option in [
                                     { value: 'hadir', label: 'Hadir' },
+                                    { value: 'berhalangan', label: 'Berhalangan' },
                   
                                 ]"
                             >
