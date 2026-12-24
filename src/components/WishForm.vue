@@ -278,7 +278,11 @@ onBeforeUnmount(() => {
                 </p>
 
                 <div v-else class="mt-6 max-h-[26rem] space-y-3 overflow-y-auto overscroll-contain pr-1">
+                    <article
+                        v-for="item in visibleItems"
+                    >
 
+                    </article>
                 </div>
             </div>
         </div>
