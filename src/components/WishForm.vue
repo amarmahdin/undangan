@@ -220,6 +220,8 @@ onBeforeUnmount(() => {
                             id="wish-message"
                             v-model="form.message"
                             required
+                            :maxlength="MAX_MESSAGE"
+                            rows="4"
                         />
                     </div>
                 </form>
