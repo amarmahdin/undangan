@@ -234,6 +234,7 @@ onBeforeUnmount(() => {
                     >
                         <template v-if="sending">Mengirim...</template>
                         <template v-else-if="configured">Kirim Ucapan</template>
+                        <template v-else>Kirim via WhatsApp</template>
                     </button>
                 </form>
             </Reveal>
