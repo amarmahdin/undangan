@@ -218,6 +218,8 @@ onBeforeUnmount(() => {
                         </div>
                         <textarea
                             id="wish-message"
+                            v-model="form.message"
+                            required
                         />
                     </div>
                 </form>
