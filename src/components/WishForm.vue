@@ -245,6 +245,7 @@ onBeforeUnmount(() => {
                     </p>
                     <p
                         v-if="!configured"
+                        class="text-center text-[11px] leading-relaxed text-muted"
                     >
 
                     </p>
