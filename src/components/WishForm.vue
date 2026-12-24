@@ -232,7 +232,7 @@ onBeforeUnmount(() => {
                         class="inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-full bg-burgundy px-6 py-3 font-display text-sm tracking-[0.18em] text-champagne uppercase transition duration-200 hover:bg-burgundy-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-burgundy active:scale-[0.99] disabled:cursor-wait disabled:opacity-70"
                         :disabled="sending"
                     >
-
+                        <template v-if="sending">Mengirim...</template>
                     </button>
                 </form>
             </Reveal>
