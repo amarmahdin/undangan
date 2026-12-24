@@ -288,7 +288,7 @@ onBeforeUnmount(() => {
                                 {{ item.name }}
                             </p>
                             <p class="text-[11px] tracking-wide text-gold/90 uppercase">
-
+                                {{ attendanceLabel[item.attendance] || item.attendance }}
                             </p>
                         </div>
                     </article>
