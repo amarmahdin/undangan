@@ -256,7 +256,10 @@ onBeforeUnmount(() => {
             <div v-if="configured" class="mt-10">
                 <Reveal from="up">
                     <p class="text-center font-display text-xs tracking-[0.28em] text-gold uppercase">
-
+                        Ucapan Tamu
+                        <span v-if="items.length" class="text-champagne/60">
+                        ·   {{ items.length }}
+                        </span>
                     </p>
                 </Reveal>
             </div>
