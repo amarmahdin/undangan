@@ -247,7 +247,8 @@ onBeforeUnmount(() => {
                         v-if="!configured"
                         class="text-center text-[11px] leading-relaxed text-muted"
                     >
-
+                        Mode sementara: WhatsApp. Setelah Firebase dikonfigurasi, ucapan
+                        akan tampil di halaman ini untuk semua tamu.
                     </p>
                 </form>
             </Reveal>
