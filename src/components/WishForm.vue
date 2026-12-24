@@ -240,6 +240,9 @@ onBeforeUnmount(() => {
                     <p v-if="status" class="text-center text-sm text-burgundy">
                         {{ status }}
                     </p>
+                    <p v-if="error" class="text-center text-sm text-burgundy-soft">
+                        {{ error }}
+                    </p>
                 </form>
             </Reveal>
         </div>
