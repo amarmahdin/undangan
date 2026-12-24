@@ -274,7 +274,7 @@ onBeforeUnmount(() => {
                     v-else-if="!items.length"
                     class="mt-6 text-center text-sm text-champagne/70"
                 >
-
+                    Belum ada ucapan. Jadilah yang pertama.
                 </p>
             </div>
         </div>
