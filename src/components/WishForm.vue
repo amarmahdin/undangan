@@ -262,6 +262,13 @@ onBeforeUnmount(() => {
                         </span>
                     </p>
                 </Reveal>
+
+                <p
+                    v-if="loading"
+                    class="mt-6 text-center text-sm text-champagne/70"
+                >
+                    Memuat ucapan...
+                </p>
             </div>
         </div>
     </section>
