@@ -254,7 +254,9 @@ onBeforeUnmount(() => {
             </Reveal>
 
             <div v-if="configured" class="mt-10">
+                <Reveal from="up">
 
+                </Reveal>
             </div>
         </div>
     </section>
