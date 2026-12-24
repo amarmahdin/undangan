@@ -285,7 +285,7 @@ onBeforeUnmount(() => {
                     >
                         <div class="flex flex-wrap items-baseline justify-between gap-2">
                             <p class="max-w-[70%] truncate font-display text-lg text-champagne">
-
+                                {{ item.name }}
                             </p>
                         </div>
                     </article>
