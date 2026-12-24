@@ -291,6 +291,11 @@ onBeforeUnmount(() => {
                                 {{ attendanceLabel[item.attendance] || item.attendance }}
                             </p>
                         </div>
+                        <p 
+                            class="mt-2 whitespace-pre-wrap break-words text-sm leading-relaxed text-champagne/85"
+                        >
+
+                        </p>
                     </article>
                 </div>
             </div>
