@@ -216,6 +216,9 @@ onBeforeUnmount(() => {
                             </label>
                             <span class="text-[11px] text-muted">{{ messageLeft }} karakter</span>
                         </div>
+                        <textarea
+                            id="wish-message"
+                        />
                     </div>
                 </form>
             </Reveal>
