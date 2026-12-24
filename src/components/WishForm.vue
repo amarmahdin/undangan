@@ -287,6 +287,9 @@ onBeforeUnmount(() => {
                             <p class="max-w-[70%] truncate font-display text-lg text-champagne">
                                 {{ item.name }}
                             </p>
+                            <p class="text-[11px] tracking-wide text-gold/90 uppercase">
+
+                            </p>
                         </div>
                     </article>
                 </div>
