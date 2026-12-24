@@ -269,6 +269,12 @@ onBeforeUnmount(() => {
                 >
                     Memuat ucapan...
                 </p>
+
+                <p
+                    v-else-if="!items.length"
+                >
+
+                </p>
             </div>
         </div>
     </section>
