@@ -233,6 +233,7 @@ onBeforeUnmount(() => {
                         :disabled="sending"
                     >
                         <template v-if="sending">Mengirim...</template>
+                        <template v-else-if="configured">Kirim Ucapan</template>
                     </button>
                 </form>
             </Reveal>
