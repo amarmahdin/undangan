@@ -295,7 +295,7 @@ onBeforeUnmount(() => {
                             class="mt-2 whitespace-pre-wrap break-words text-sm leading-relaxed text-champagne/85"
                             :class="expanded[item.id] || !isLong(item.message) ? '' : 'line-clamp-4'"
                         >
-
+                            {{ item.message }}
                         </p>
                     </article>
                 </div>
