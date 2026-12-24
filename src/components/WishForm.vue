@@ -283,7 +283,9 @@ onBeforeUnmount(() => {
                         :key="item.id"
                         class="rounded-2xl border border-champagne/15 bg-burgundy-deep/35 px-5 py-4 text-champagne"
                     >
+                        <div class="flex flex-wrap items-baseline justify-between gap-2">
 
+                        </div>
                     </article>
                 </div>
             </div>
