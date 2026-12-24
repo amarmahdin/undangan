@@ -252,6 +252,10 @@ onBeforeUnmount(() => {
                     </p>
                 </form>
             </Reveal>
+
+            <div v-if="configured" class="mt-10">
+
+            </div>
         </div>
     </section>
 </template>
