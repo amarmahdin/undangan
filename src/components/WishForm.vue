@@ -281,6 +281,7 @@ onBeforeUnmount(() => {
                     <article
                         v-for="item in visibleItems"
                         :key="item.id"
+                        class="rounded-2xl border border-champagne/15 bg-burgundy-deep/35 px-5 py-4 text-champagne"
                     >
 
                     </article>
