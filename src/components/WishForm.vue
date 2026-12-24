@@ -276,6 +276,10 @@ onBeforeUnmount(() => {
                 >
                     Belum ada ucapan. Jadilah yang pertama.
                 </p>
+
+                <div v-else class="mt-6 max-h-[26rem] space-y-3 overflow-y-auto overscroll-contain pr-1">
+
+                </div>
             </div>
         </div>
     </section>
