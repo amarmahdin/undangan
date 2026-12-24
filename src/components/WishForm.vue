@@ -243,6 +243,11 @@ onBeforeUnmount(() => {
                     <p v-if="error" class="text-center text-sm text-burgundy-soft">
                         {{ error }}
                     </p>
+                    <p
+                        v-if="!configured"
+                    >
+
+                    </p>
                 </form>
             </Reveal>
         </div>
