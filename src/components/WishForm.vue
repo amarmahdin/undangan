@@ -236,6 +236,10 @@ onBeforeUnmount(() => {
                         <template v-else-if="configured">Kirim Ucapan</template>
                         <template v-else>Kirim via WhatsApp</template>
                     </button>
+
+                    <p v-if="status" class="text-center text-sm text-burgundy">
+                        {{ status }}
+                    </p>
                 </form>
             </Reveal>
         </div>
