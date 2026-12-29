@@ -309,7 +309,7 @@ onBeforeUnmount(() => {
                             v-if="formatTime(item.createdAt)"
                             class="mt-3 text-[11px] text-champagne/50"
                         >
-
+                            {{ formatTime(item.createdAt) }}
                         </p>
                     </article>
                 </div>
