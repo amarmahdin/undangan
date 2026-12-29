@@ -297,6 +297,12 @@ onBeforeUnmount(() => {
                         >
                             {{ item.message }}
                         </p>
+                        <button
+                            v-if="isLong(item.message)"
+                            
+                        >
+
+                        </button>
                     </article>
                 </div>
             </div>
