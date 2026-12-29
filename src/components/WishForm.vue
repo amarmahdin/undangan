@@ -307,6 +307,7 @@ onBeforeUnmount(() => {
                         </button>
                         <p
                             v-if="formatTime(item.createdAt)"
+                            class="mt-3 text-[11px] text-champagne/50"
                         >
 
                         </p>
