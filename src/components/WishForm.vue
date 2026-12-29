@@ -301,6 +301,7 @@ onBeforeUnmount(() => {
                             v-if="isLong(item.message)"
                             type="button"
                             class="mt-2 cursor-pointer text-left text-[11px] tracking-wide text-gold uppercase transition hover:text-champagne"
+                            @click="toggleExpand(item.id)"
                         >
 
                         </button>
