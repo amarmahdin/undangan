@@ -305,6 +305,11 @@ onBeforeUnmount(() => {
                         >
                             {{ expanded[item.id] ? 'Sembunyikan' : 'Selengkapnya' }}
                         </button>
+                        <p
+                            v-if="formatTime(item.createdAt)"
+                        >
+
+                        </p>
                     </article>
                 </div>
             </div>
