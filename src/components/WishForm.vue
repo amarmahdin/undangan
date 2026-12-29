@@ -319,7 +319,7 @@ onBeforeUnmount(() => {
                             class="inline-flex min-h-10 cursor-pointer items-center justify-center rounded-full border border-gold/40 bg-burgundy-deep/80 px-5 py-2 font-display text-xs tracking-[0.16em] text-champagne uppercase transition hover:border-gold hover:bg-burgundy-soft"
                             @click="showMore"
                         >
-
+                            Tampilkan lebih banyak
                         </button>
                     </div>
                 </div>
