@@ -314,7 +314,11 @@ onBeforeUnmount(() => {
                     </article>
 
                     <div v-if="hasMore" class="sticky bottom-0 bg-gradient-to-t from-burgundy via-burgundy/95 to-transparent pb-1 pt-4 text-center">
+                        <button
+                            type="button"
+                        >
 
+                        </button>
                     </div>
                 </div>
             </div>
