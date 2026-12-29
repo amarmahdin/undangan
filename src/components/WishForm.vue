@@ -312,6 +312,10 @@ onBeforeUnmount(() => {
                             {{ formatTime(item.createdAt) }}
                         </p>
                     </article>
+
+                    <div v-if="hasMore" class="sticky bottom-0 bg-gradient-to-t from-burgundy via-burgundy/95 to-transparent pb-1 pt-4 text-center">
+
+                    </div>
                 </div>
             </div>
         </div>
