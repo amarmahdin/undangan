@@ -46,4 +46,7 @@ export const invitation = {
             'Jl. Gatot Subroto, Kel. Bukit Wolio Indah, Kec. Wolio, Kota Baubau',
         mapsQuery: 'Jl. Gatot Subroto Bukit Wolio Indah Wolio Kota Baubau',
     },
+    hosts: [
+
+    ],
 }
