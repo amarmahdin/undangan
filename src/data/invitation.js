@@ -5,4 +5,7 @@ export const invitation = {
         parents: 'Anak ke 3 dari Bapak Manaf La Ziu (Alm.) & Ibu Darlin Andry',
         photo: 'bride.jpg',
     },
+    groom: {
+        
+    },
 }
