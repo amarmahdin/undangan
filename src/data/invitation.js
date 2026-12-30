@@ -12,4 +12,6 @@ export const invitation = {
             'Anak pertama dari Bapak Rais Jaya Rachman, S.I.Kom & Ibu Yuni Kodore Yanti',
         photo: 'groom.jpg',
     },
+    dateLabel: 'Senin, 19 Oktober 2026',
+    city: 'Kota Baubau',
 }
