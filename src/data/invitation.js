@@ -42,5 +42,8 @@ export const invitation = {
     ],
     vanue: {
         name: 'Kediaman Mempelai Wanita',
+        address:
+            'Jl. Gatot Subroto, Kel. Bukit Wolio Indah, Kec. Wolio, Kota Baubau',
+        mapsQuery: 'Jl. Gatot Subroto Bukit Wolio Indah Wolio Kota Baubau',
     },
 }
