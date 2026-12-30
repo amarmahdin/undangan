@@ -24,4 +24,7 @@ export const invitation = {
     closing: "Wassalamu'alaikum Warahmatullahi Wabarakatuh",
     intro:
         'Maha Suci Allah SWT. yang telah menciptakan makhluk-Nya berpasangan. Dengan memanjatkan rahmat dan ridho-Nya, kami bermaksud menyelenggarakan pernikahan putra-putri kami:',
+    events: [
+        
+    ],
 }
