@@ -21,4 +21,7 @@ export const invitation = {
         'Dan diantara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tentram kepada-Nya dan dijadikan-Nya diantaramu rasa kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda bagi kaum yang berpikir.',
     quoteSource: 'Qs. Ar-Rum : 21',
     greeting: "Assalamu'alaikum Warahmatullahi Wabarakatuh",
+    closing: "Wassalamu'alaikum Warahmatullahi Wabarakatuh",
+    intro:
+        'Maha Suci Allah SWT. yang telah menciptakan makhluk-Nya berpasangan. Dengan memanjatkan rahmat dan ridho-Nya, kami bermaksud menyelenggarakan pernikahan putra-putri kami:',
 }
