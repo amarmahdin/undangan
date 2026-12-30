@@ -6,6 +6,7 @@ export const invitation = {
         photo: 'bride.jpg',
     },
     groom: {
-        
+        shortName: 'Eka',
+        fullName: 'Eka Rachman Jaya, A.Md.T.',
     },
 }
