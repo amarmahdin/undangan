@@ -30,6 +30,7 @@ export const invitation = {
             dayName: 'Senin',
             day: '19',
             monthYear: 'Oktober 2026',
+            time: '09.00 WITA — Selesai',
         }
     ],
 }
