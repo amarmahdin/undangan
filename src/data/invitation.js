@@ -40,4 +40,7 @@ export const invitation = {
             time: '12.30 WITA — Selesai',
         },
     ],
+    vanue: {
+
+    },
 }
