@@ -16,4 +16,7 @@ export const invitation = {
     city: 'Kota Baubau',
     timezone: 'WITA',
     targetDate: '2026-10-19T01:00:00.000Z',
+    coverPhoto: 'photo-adat.jpg',
+    quote:
+        'Dan diantara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tentram kepada-Nya dan dijadikan-Nya diantaramu rasa kasih sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda bagi kaum yang berpikir.',
 }
