@@ -28,6 +28,8 @@ export const invitation = {
         {
             title: 'Akad Nikah',
             dayName: 'Senin',
+            day: '19',
+            monthYear: 'Oktober 2026',
         }
     ],
 }
