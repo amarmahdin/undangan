@@ -48,5 +48,6 @@ export const invitation = {
     },
     hosts: [
         { name: 'Manaf La Ziu (Alm.)', role: 'Orang tua mempelai wanita' },
+        { name: 'Darlin Andry', role: 'Orang tua mempelai wanita' },
     ],
 }
