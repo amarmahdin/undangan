@@ -8,5 +8,8 @@ export const invitation = {
     groom: {
         shortName: 'Eka',
         fullName: 'Eka Rachman Jaya, A.Md.T.',
+        parents:
+            'Anak pertama dari Bapak Rais Jaya Rachman, S.I.Kom & Ibu Yuni Kodore Yanti',
+        photo: 'groom.jpg',
     },
 }
