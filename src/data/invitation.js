@@ -41,6 +41,6 @@ export const invitation = {
         },
     ],
     vanue: {
-
+        name: 'Kediaman Mempelai Wanita',
     },
 }
