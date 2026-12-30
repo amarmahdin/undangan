@@ -35,6 +35,8 @@ export const invitation = {
         {
             title: 'Perjamuan',
             dayName: 'Senin',
+            day: '19',
+            monthYear: 'Oktober 2026',
         },
     ],
 }
