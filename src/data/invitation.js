@@ -14,4 +14,6 @@ export const invitation = {
     },
     dateLabel: 'Senin, 19 Oktober 2026',
     city: 'Kota Baubau',
+    timezone: 'WITA',
+    targetDate: '2026-10-19T01:00:00.000Z',
 }
