@@ -47,6 +47,6 @@ export const invitation = {
         mapsQuery: 'Jl. Gatot Subroto Bukit Wolio Indah Wolio Kota Baubau',
     },
     hosts: [
-
+        { name: 'Manaf La Ziu (Alm.)', role: 'Orang tua mempelai wanita' },
     ],
 }
