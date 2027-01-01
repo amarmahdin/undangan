@@ -55,6 +55,7 @@ export const invitation = {
     familyBride: [
         'AKBP. Noer Alam, S.I.K',
         'AKBP. Arie Sumarni',
-        
+        'Aiptu (Purn.) H. Arsyad La Ziu',
+        'AKP. Gayuh Pambudhi Utomo, S.Tr.K., S.I.K',
     ]
 }
