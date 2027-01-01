@@ -70,5 +70,8 @@ export const invitation = {
         'H. Andi Hamsah Machmud, S.Sos., M.Si.',
         'H. Buya Hamka Baa',
         'H. Muh. Arsyad Mattereng',
+        'Tiesdjalin, B.Sc',
+        'Usman. HT',
+        'Rahmat Jaya Rachman',
     ],
 }
