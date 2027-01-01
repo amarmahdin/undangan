@@ -57,5 +57,7 @@ export const invitation = {
         'AKBP. Arie Sumarni',
         'Aiptu (Purn.) H. Arsyad La Ziu',
         'AKP. Gayuh Pambudhi Utomo, S.Tr.K., S.I.K',
+        'Abdul Rahman, S.Pd., M.Si',
+        'Asdi Uda',
     ]
 }
