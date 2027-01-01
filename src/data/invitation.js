@@ -66,5 +66,7 @@ export const invitation = {
     familyGroom: [
         'Ny. Hj. Sitti Nahariah Rachman',
         'Samsu Abdul Umar Samiun, S.H',
+        'Yusman Fahim, S.E',
+        'H. Andi Hamsah Machmud, S.Sos., M.Si.',
     ],
 }
