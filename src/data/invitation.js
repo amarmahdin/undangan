@@ -89,6 +89,6 @@ export const invitation = {
         { src: 'gallery/12.jpg', alt: 'Euis dan Eka — foto 12' },
     ],
     music: {
-        
+        file: 'audio/amin-paling-serius.mp3',
     }
 }
