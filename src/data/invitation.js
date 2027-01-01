@@ -93,6 +93,6 @@ export const invitation = {
         volume: 0.45,
     },
     loveStory: {
-        
+        enabled: true,
     }
 }
