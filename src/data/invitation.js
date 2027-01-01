@@ -62,5 +62,8 @@ export const invitation = {
         'Ipda Aan Hendrawan, S.H., M.A.P',
         'La Ode Ridwan',
         'Arwaha',
-    ]
+    ],
+    familyGroom: [
+
+    ],
 }
