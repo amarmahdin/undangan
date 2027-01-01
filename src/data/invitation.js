@@ -52,4 +52,9 @@ export const invitation = {
         { name: 'Rais Jaya Rachman, S.I.Kom', role: 'Orang tua mempelai pria' },
         { name: 'Yuni Kodore Yanti', role: 'Orang tua mempelai pria' },
     ],
+    familyBride: [
+        'AKBP. Noer Alam, S.I.K',
+        'AKBP. Arie Sumarni',
+        
+    ]
 }
