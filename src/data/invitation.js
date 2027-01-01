@@ -99,7 +99,8 @@ export const invitation = {
         items: [
             {
                 paragraph: [
-
+                    'Tidak semua awal perlu diceritakan panjang, Karena yang bertahan akan selalu menemukan jalannya.',
+                    'Bukan karena semuanya sempurna, melainkan karena kami terus belajar untuk tumbuh bersama.',
                 ],
             }
         ]
