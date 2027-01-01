@@ -76,5 +76,7 @@ export const invitation = {
     ],
     gallery: [
         { src: 'gallery/1.jpg', alt: 'Euis dan Eka — foto 1' },
+        { src: 'gallery/2.jpg', alt: 'Euis dan Eka — foto 2' },
+        { src: 'gallery/3.jpg', alt: 'Euis dan Eka — foto 3' },
     ],
 }
