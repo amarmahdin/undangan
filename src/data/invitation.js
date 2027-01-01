@@ -61,5 +61,6 @@ export const invitation = {
         'Asdi Uda',
         'Ipda Aan Hendrawan, S.H., M.A.P',
         'La Ode Ridwan',
+        'Arwaha',
     ]
 }
