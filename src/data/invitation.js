@@ -59,5 +59,7 @@ export const invitation = {
         'AKP. Gayuh Pambudhi Utomo, S.Tr.K., S.I.K',
         'Abdul Rahman, S.Pd., M.Si',
         'Asdi Uda',
+        'Ipda Aan Hendrawan, S.H., M.A.P',
+        'La Ode Ridwan',
     ]
 }
