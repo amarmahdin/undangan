@@ -75,6 +75,6 @@ export const invitation = {
         'Rahmat Jaya Rachman',
     ],
     gallery: [
-        
+        { src: 'gallery/1.jpg', alt: 'Euis dan Eka — foto 1' },
     ],
 }
