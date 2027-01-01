@@ -94,5 +94,7 @@ export const invitation = {
     },
     loveStory: {
         enabled: true,
+        title: 'Love Story',
+        subtitle: 'Asmaraloka',
     }
 }
