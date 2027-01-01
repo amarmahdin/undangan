@@ -97,7 +97,11 @@ export const invitation = {
         title: 'Love Story',
         subtitle: 'Asmaraloka',
         items: [
-            
+            {
+                paragraph: [
+
+                ],
+            }
         ]
     }
 }
