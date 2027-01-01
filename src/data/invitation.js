@@ -90,5 +90,6 @@ export const invitation = {
     ],
     music: {
         file: 'audio/amin-paling-serius.mp3',
+        volume: 0.45,
     }
 }
