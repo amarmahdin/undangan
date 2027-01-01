@@ -74,4 +74,7 @@ export const invitation = {
         'Usman. HT',
         'Rahmat Jaya Rachman',
     ],
+    gallery: [
+        
+    ],
 }
